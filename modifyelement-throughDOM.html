@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #main{
+        color: purple;
+       font-size: 50px;
+       margin-top:50px ;
+       cursor: pointer;
+       transition: 2s;
+        text-align: center;
+    }
+</style>
+<body>
+    <div id="main" onmouseover="modify()" onmouseleave="unmodify()">Ws CubeTech</div>
+</body>
+<script>
+    function modify()
+    {
+        let a=document.getElementById("main");
+        a.style.fontSize="100px"
+        a.style.fontFamily="verdana"
+        a.style.color="pink"
+        // document.getElementById("main").style.fontsize="100px";
+         // document.querySelector("main").style.fontfamily="verdana";
+         //document.getElementById("main").style.color="red";
+    }
+     function unmodify()
+    {
+        let a=document.getElementById("main");
+        a.style.fontSize="10px"
+        a.style.fontFamily="segoe"
+        a.style.color="red"
+        // document.getElementById("main").style.fontsize="100px";
+         // document.querySelector("main").style.fontfamily="verdana";
+         //document.getElementById("main").style.color="red";
+    }
+</script>
+</html>

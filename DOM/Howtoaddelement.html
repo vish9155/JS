@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn" onclick="add()">Add</button>
+    <div class="dyn">
+
+    </div>
+</body>
+<script>
+   
+    let btnn=document.getElementById("btn");
+    let el=document.querySelector(".dyn");
+    function add(){
+         let name=prompt("enter")
+        let el1=document.createElement("li")
+        el1.innerHTML=name;
+        el.appendChild(el1)
+    }
+</script>
+</html>

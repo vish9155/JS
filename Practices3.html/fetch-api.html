@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+   ( async function getdata()
+    {
+        let response=await fetch("https://api.adviceslip.com/advice");
+        console.log(response);
+        let data=await response.json()//json format;
+        console.log(data)
+        console.log(data.slip.id)
+        console.log(data.slip.advice)
+    })()
+</script>
+</html>

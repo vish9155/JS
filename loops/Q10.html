@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+  let   n=parseInt(prompt("enter n"))
+  let  x=n
+  let   s=0;
+  let count=0;
+  let  r;
+    while(n>0)
+    {
+       
+        n=Math.floor(n/10)
+        count++;
+    }
+    document.writeln(count);
+    x=n
+ 
+    while(n>0)
+    {
+        r=n%10;
+        s=s+Math.pow(r,count);
+        n=Math.floor(n/10)
+    }
+    if(s==x)
+    {
+        document.writeln("pallidrome")
+    }
+    else
+    document.writeln("not pallidrome")
+</script>
+</html>

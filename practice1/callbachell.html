@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    /* function xyz(val,fun)
+     {
+         document.writeln("hello");
+         fun(val);
+     }
+     function abc(name)
+     {
+         document.writeln(name);
+     }
+ 
+     xyz(abc("vishal"))*/
+
+    function abc(val, fun) {
+        document.writeln("hello")
+
+        setTimeout(() => {
+            fun(val)
+        }, 2000)
+
+    }
+    function xyz(val2, fun2) {
+      
+
+        setTimeout(() => {
+            fun2(val2)
+        }, 2000)
+
+    }
+    function mnp(val3, fun3) {
+    
+
+        setTimeout(() => {
+            fun3(val3)
+        }, 2000)
+
+    }
+    /* function xyz(name)
+      {
+          document.writeln(name);
+      }*/
+
+    // abc(xyz("vishal"))
+
+    //setTimeout(abc,2000,"vishal",xyz)
+
+
+
+    //this is callbackhell
+
+    setTimeout(abc('vishal', (data) => {
+        document.writeln(data);
+        xyz('kushal', (data2) => {
+            document.writeln(data2);
+            mnp('shalini', (data3) => {
+                document.writeln(data3)
+            })
+        })
+    }), 2000)
+</script>
+
+</html>

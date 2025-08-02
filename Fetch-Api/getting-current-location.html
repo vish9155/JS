@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>Getting current Location</h1>
+   <button id="btn">Get Location</button>
+</body>
+<script>
+let btn=document.querySelector("#btn");
+async function getdata(lat,long)
+{
+    let response=await fetch(`http://api.weatherapi.com/v1/current.json?key=909e51cb6bc349d4bfa135006252807&q=${lat},${long}&aqi=yes`)
+    return await response.json()
+}
+btn.addEventListener("click",async()=>{
+    navigator.geolocation.getCurrentPosition(async (position)=>{
+    console.log(position);
+    let data=await getdata(position.coords.latitude,position.coords.longitude)
+    console.log(data)
+    },(err)=>{document.writeln("error")})
+})
+</script>
+</html>

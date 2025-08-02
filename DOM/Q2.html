@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="one">
+    <br>
+    <br>
+    <button onclick="abc()">
+        click me
+    </button>
+    <br>
+    <br>
+    <input type="text" name="" id="two">
+</body>
+<script>
+    //how to get value on click event
+    function abc()
+    {
+       let data=document.getElementById("one").value;
+       document.getElementById("two").value=data;
+       document.getElementById("one").value=null;
+    }
+</script>
+</html>

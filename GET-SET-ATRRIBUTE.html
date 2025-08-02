@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+    .red{
+        color: red;
+    }
+    .blue{
+        color: blue;
+    }
+</style>
+<body>
+    <div id="test" class="red">
+        hello everyone
+    </div>
+    <button onclick="add()">Add</button>
+   
+</body>
+<script>
+let test = document.querySelector("#test");
+function add(){
+    let cls=test.getAttribute("class");
+   // document.getElementById("res").innerText=cls;
+   if(cls==="red")
+   {
+    test.setAttribute("class","blue")
+   }
+     else
+   {
+    test.setAttribute("class","red")
+   }
+}
+</script>
+</html>

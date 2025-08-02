@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="res"></div>
+    <button id="btn">click me</button>
+    <button onclick="stop()">stop</button>
+</body>
+<script>
+let button=  document.getElementById("btn")
+button.addEventListener("click",found)
+  let i=0;
+function found()
+{
+ 
+    document.getElementById("res").innerHTML=i;
+    i++;
+ 
+}
+button.addEventListener("click",change)
+function change()
+{
+    document.getElementById("res").style.color="red"
+    document.getElementById("res").style.fontSize="32px"
+}
+button.addEventListener("mouseenter",change2)
+function change2()
+{
+    document.getElementById("btn").style.color="green"
+    document.getElementById("btn").style.fontSize="32px"
+}
+
+button.addEventListener("mouseleave",()=>{
+    document.getElementById("btn").style.color="purple"
+    document.getElementById("btn").style.fontSize="16px"
+})
+
+function stop()
+{
+    button.removeEventListener("click",found);
+}
+</script>
+</html>

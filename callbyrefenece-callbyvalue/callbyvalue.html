@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    function add(a = 9, b = 7)//formal parameter->it is define in the function//it is create and store in database
+    {
+       a=a+1;
+       b=b+2
+       
+        document.writeln("a" + a)
+        document.writeln("b" + b)
+    }
+    let x = 99;
+    let y = 1;
+    add(x, y)//actual parameter->it is specify in function call //store value
+
+    document.writeln("x" + x)
+    document.writeln("y" + y)
+    // In call by value actual value can not be affected to any change in variable not affect the actual argument
+    //in this method we can pass only copies of variable and actual argument of function
+
+</script>
+
+</html>

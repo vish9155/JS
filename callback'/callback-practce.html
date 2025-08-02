@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+
+   /*function xyz(num,num2,x)
+    {
+     document.writeln(num);
+     x(num2)
+    }
+    function abc(num2)
+    {
+        document.writeln("2nd number:"+num2)
+    }
+    xyz(3,5,abc)*/
+
+
+   /* function xyz(num,num2,x)
+    {
+     document.writeln(num);
+     x(num2)
+    }
+    function abc(num2)
+    {
+        document.writeln("2nd number:"+num2)
+    }
+setTimeout(xyz,2000,9,9,abc)*/
+
+/*function xyz(data,nextdata)
+{
+    document.writeln("Data fetching....");
+    setTimeout(
+        ()=>{
+           nextdata(data)
+        },2000)
+}
+xyz(9,(val)=>{
+    document.writeln(val)
+});*/
+
+/*function abc(n,fun)
+{
+   
+    setTimeout(()=>{
+        fun(n);
+    },2000)
+}
+function xyz(m,fun2)
+{
+    document.writeln("Data fetching2......")
+     setTimeout(()=>{
+        fun2(m);
+    },2000)
+}
+function mnp(p,fun3)
+{
+    document.writeln("Data fetching3......")
+     setTimeout(()=>{
+        fun3(p);
+    },2000)
+}
+  document.writeln("Data fetching1......")
+abc(90,(data)=>{
+   
+    document.writeln(data)
+; xyz(80,(val)=>{
+   document.writeln(val)
+,mnp(70,(num)=>{
+document.writeln(num)
+})})})*/
+
+//this above and below example is callback hell
+
+function getdata(data,nextdata)
+{
+    document.writeln("fetching data's...")
+
+    setTimeout( ()=>{
+        document.writeln(data);
+        if(nextdata)
+        {
+           nextdata() 
+        }
+    },2000)
+   
+}
+
+getdata(80,()=>{
+ getdata(70,()=>{
+    getdata(90)
+ })
+})
+</script>
+</html>

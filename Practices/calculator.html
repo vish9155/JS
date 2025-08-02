@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="calculator">
+        <input type="text" id="input-box" disabled>
+        <div class="calculate">
+            <button onclick="press('1')">1</button>
+            <button onclick="press('2')">2</button>
+            <button onclick="press('3')">3</button>
+            <button onclick="press('+')">+</button>
+            <button onclick="press('4')">4</button>
+            <button onclick="press('5')">5</button>
+            <button onclick="press('6')">6</button>
+            <button onclick="press('-')">-</button>
+            <button onclick="press('7')">7</button>
+            <button onclick="press('8')">8</button>
+            <button onclick="press('9')">9</button>
+            <button onclick="press('*')">*</button>
+            <button onclick="press('0')">0</button>
+            <button onclick="press('/')">/</button>
+            <button onclick=calculate()>=</button>
+            <button onclick="press('.')">.</button>
+            <button id="clear">Clear</button>
+        </div>
+    </div>
+</body>
+<script>
+    let display = document.querySelector("#input-box");
+    let clear=document.querySelector("#clear");
+    function press(val) {
+        display.value += val;
+
+    }
+    function calculate() {
+      
+    display.value = eval(display.value)
+       
+      
+           // display.innerText="Error"
+     
+       
+    }
+    clear.addEventListener("click",()=>{
+        display.value=""
+    })
+
+</script>
+
+</html>

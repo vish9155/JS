@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .A {
+            color: red;
+            background: purple;
+        }
+
+        .B {
+            color: darkblue;
+            background: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="res">Hello My Dear's</h1>
+    <button onclick="add()">class A</button>
+    <button onclick="add2()"> class B</button>
+    <h1 id="res2">Hello My Dear's</h1>
+    <button onclick="add3()">class A</button>
+    <button onclick="add4()"> class B</button>
+</body>
+<script>
+    function add()
+    {
+        if(document.querySelector("#res").className)
+        {
+           document.querySelector("#res").removeAttribute("class");
+        }       
+       else{
+         document.querySelector("#res").classList.add("A");
+       }
+    }
+     function add2()
+    {
+       if(document.querySelector("#res").className)
+        {
+           document.querySelector("#res").removeAttribute("class");
+        }       
+       else{
+         document.querySelector("#res").classList.add("B");
+       }
+       
+    }
+     function add3()
+    {
+        if(document.querySelector("#res2").className)
+        {
+           document.querySelector("#res2").removeAttribute("class");
+        }       
+       else{
+         document.querySelector("#res2").classList.add("A");
+       }
+    }
+     function add4()
+    {
+       if(document.querySelector("#res2").className)
+        {
+           document.querySelector("#res2").removeAttribute("class");
+        }       
+       else{
+         document.querySelector("#res2").classList.add("B");
+       }
+       
+    }
+</script>
+</html>

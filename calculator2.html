@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" id="one" autofocus>
+    <select id="op">
+        <option value="select">select</option>
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+        <option value="**">**</option>
+        <option value="%">%</option>
+    </select>
+    <input type="text" name="" id="two">
+    <button onclick="calculate()">=</button>
+    <input type="text" id="res" readonly>
+</body>
+<script>
+    function calculate(){
+        let a=document.getElementById("one").value;
+        let b=document.getElementById("two").value;
+        let ope=document.getElementById("op").value;
+        let res;
+        if(ope=="+")
+        {
+             res=parseInt(a)+parseInt(b);
+        }
+         else if(ope=="-")
+        {
+             res=parseInt(a)-parseInt(b);
+        }
+         else if(ope=="*")
+        {
+             res=parseInt(a)*parseInt(b);
+        }
+         else if(ope=="/")
+        {
+             res=parseInt(a)/parseInt(b);
+        }
+        else if(ope=="%")
+        {
+             res=parseInt(a)%parseInt(b);
+        }
+         else if(ope=="**")
+        {
+             res=parseInt(a)*parseInt(b);
+        }
+        document.getElementById("res").value=res
+    }
+</script>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="res">Hello coder's How are you</h1>
+    <button id="btn" onclick="change()" onmouseover="btncolor()" onmousemove="btnchange2()" onmouseout="btnchange()">Click me</button>
+</body>
+<script>
+    function change()
+    {
+        document.getElementById("res").style.color="red";
+        document.getElementById("res").style.backgroundColor="green";
+    }
+     function btncolor()
+    {
+        document.getElementById("btn").style.color="indigo";
+    }
+    function btnchange()
+    {
+        document.getElementById("btn").style.color="yellow";
+    }
+    /*function btnchange2()
+    {
+        document.getElementById("btn").style.color="black";
+    }*/
+</script>
+</html>

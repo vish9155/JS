@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="p1"></p>
+    <button id="btn">getdata</button>
+</body>
+<script>
+    //fetch api is provide interface for fetching the resources(sending,reciving).
+    //it uses response and request;
+    //fetch()->it is fecthing the data. And the fetched data give promise pending in json format
+    //json()->its return second promise that is resolve;
+    //ajax-> asynchronus js xtml->to tranfer data in one location to another location;
+    //syntax const data=fetch(url,[otions])
+
+    ///EXAMPLE
+
+async function getdata()
+{
+    let response=await fetch("https://meowfacts.herokuapp.com/");
+   // console.log(response)//json format
+    let data=await response.json();
+    console.log(data)
+  //  console.log(data.data[0])
+    para.innerText=data.data[0];
+}
+//getdata()
+
+let getfact=document.querySelector("#btn");
+let para=document.querySelector("#p1");
+
+getfact.addEventListener("click",getdata);
+  
+</script>
+</html>

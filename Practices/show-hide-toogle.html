@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+          
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+       form{
+        width: 550px;
+        margin: auto;
+       }
+     label{
+      
+        font-size: 25px;
+        width: 200px;
+        display: block;
+        float: left;
+     }
+     .clear{
+        clear: both;
+     }
+     input{
+        font-size: 20px;
+       
+        display: block;
+        float: left;
+     }
+     div{
+      margin: 10px;
+     }
+     button{
+        width: auto;
+        padding: 5px;
+        border: none;
+        box-shadow: 0px 0px 2px 1px gray;
+        font-size: 16px;
+         }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <fieldset>
+            <legend>Login Form</legend>
+            <div>
+                <label for="user">UserName:</label>
+                <input type="text" id="user" required autofocus>
+                <div class="clear"></div>
+            </div>
+            <div>
+                <label for="pass">Password:</label>
+                <input type="password" id="pass" maxlength="16" minlength="8" required>
+                <div class="clear"></div>
+            </div>
+
+            <div>
+                <button type="submit" value="Submit">
+                    Submit
+                </button>
+                <button type="button" onclick="toggle(this)" style=" width:200px;">
+                    Show Password
+                </button>
+
+            </div>
+        </fieldset>
+    </form>
+</body>
+<script>
+    let password = document.querySelector("#pass");
+    function toggle(elm) {
+        let pass = password.getAttribute("type");
+        if (pass === "password") {
+            password.setAttribute("type", "text")
+            elm.innerText = "Hide Password";
+        }
+        else {
+            password.setAttribute("type", "password")
+            elm.innerText = "Show Password";
+        }
+
+    }
+</script>
+
+</html>

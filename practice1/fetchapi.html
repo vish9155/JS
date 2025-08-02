@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+/*async function getdata()
+{
+    let response=await fetch("https://api.unsplash.com/photos/random");
+    console.log(response)//json formate
+    let data=await response.json();
+    console.log(data)
+    console.log(data.errors[0])
+}
+getdata()*/
+async function getdata()
+{
+    let response=await fetch("https://dog.ceo/api/breeds/list/all");
+    console.log(response)//json formate
+    let data=await response.json();
+    console.log(data)
+   console.log(data.message.australian[0])
+   console.log(data.message.australian[1])
+}
+getdata()
+</script>
+</html>

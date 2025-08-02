@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <h1 id="res">0</h1>
+    <button onclick="show()">
+        call
+    </button>
+  
+</body>
+<script>
+    
+  let  a=parseInt(document.getElementById("res").innerHTML);
+    function show()
+    {
+        if(a<100)
+        {
+            a++;
+           document.getElementById("res").innerHTML=a;
+                   
+        }
+        else{
+             clearInterval(tm)
+            console.log("hello")
+        }
+           
+    }
+     let tm=setInterval(show,1000)
+  
+  
+    
+
+ 
+
+</script>
+</html>

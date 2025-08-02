@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="res" ></h1>
+    <button  onclick="start()">start</button>
+    <button  onclick="stop()">stop</button>
+</body>
+<script>
+    let my=setInterval(xyz,1000)
+    let a=100
+    let count=0;
+function xyz()
+{
+
+   if(count<=a)
+    {
+       
+    let data= document.getElementById("res").innerText=count;
+   
+     count++;
+    }
+   
+}
+function stop(){
+    clearInterval(my)
+}
+function start()
+{
+    setInterval(xyz,1000)
+}
+   
+
+</script>
+</html>

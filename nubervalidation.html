@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Please enter a number:
+    <br>
+    <input type="text" name="" id="" onkeyup="val(this)">
+    <div id="res"></div>
+</body>
+<script>
+    document.getElementById("res").style.color="red";
+    function val(x)
+    {
+        if(isNaN(x.value))
+        {
+            document.getElementById("res").innerHTML="Please enter a valid number"
+        }
+        else{
+            document.getElementById("res").innerHTML=""
+        }
+        if(x.value.length >10)
+        {
+            document.getElementById("res").innerHTML="Please enter a only 10 digits number"
+        }
+    }
+</script>
+</html>

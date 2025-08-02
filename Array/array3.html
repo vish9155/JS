@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="res"></h1>
+    <button onclick="show()">show</button>
+    <button onclick="push()">push</button>
+    <button onclick="pop()">pop</button>
+    <button onclick="unshifty()">unshifty</button>
+    <button onclick="shift()">shift</button>
+    <button onclick="splicede()">splicetodelete</button>
+    <button onclick="spliceadd()">splicetoadd</button>
+    <button onclick="slice()">slice</button>
+    <button onclick="join()">join</button>
+
+    
+</body>
+<script>
+    var fruit=['apple','kiwi','papaya','guava']
+    function show()
+    {
+        
+        document.getElementById("res").innerText=fruit
+    }
+    function push()
+    {
+        //it is add element in last
+        let a=fruit.push("watermelone");
+        document.getElementById("res").innerHTML=a
+    }
+    function pop()
+    {
+     // it delete element in last index
+        let b=fruit.pop();
+        document.getElementById("res").innerHTML=b
+    }
+    function unshifty()
+    {
+     //to add element in the 1st index
+        let c=fruit.unshift("peach");
+        document.getElementById("res").innerHTML=c
+    }
+    function shift()
+    {
+        //to delete element in 1st index
+        let d=fruit.shift();
+        document.getElementById("res").innerHTML=d;
+    }
+    function splicede()
+    {
+        //to delete multiple item through the index
+        let e=fruit.splice(0,3);
+        document.getElementById("res").innerHTML=e
+    }
+    function spliceadd()
+    {
+        // to add multiple item throung index in last
+        let f=fruit.push(0,4,"watermelone");
+        document.getElementById("res").innerHTML=f
+    }
+    function slice()
+    {
+        //to copy the porstion of array
+        let e=fruit.slice(1,3);
+        document.getElementById("res").innerHTML=e
+    }
+
+    function join()
+    {
+        let a=fruit.join(" ")
+        document.getElementById("res").innerHTML=a
+    }
+</script>
+</html>

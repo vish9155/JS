@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .red {
+            color: red;
+        }
+
+        .blue {
+            color: blue;
+            font-size: 25px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="test" class="red">hello coder's</div>
+    <button onclick="add()">add</button>
+</body>
+<script>
+     let test=document.querySelector(".red");
+ function add()
+ {
+
+    let cls=test.getAttribute("class");
+    if(cls==="red")
+    {
+        test.setAttribute("class","blue")
+    }
+    else{
+          test.setAttribute("class","red")
+    }
+ }
+</script>
+
+</html>

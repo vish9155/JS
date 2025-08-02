@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="containner">
+        <h2>Enter CityName</h2>
+        <input type="text" id="city">
+        <button type="submit" id="btn">Search</button>
+        <div id="detail">
+            <h1 id="CityName">CityName Region Country</h1>
+            <h2 id="citytime">LocalTime</h2>
+            <h3 id="temp">Temprature</h3>
+            <h4 id="text">cloud</h4>
+            <img src="" id="icon">icon
+
+        </div>
+    </div>
+</body>
+<script>
+    let btn = document.querySelector("#btn")
+    let input = document.querySelector("#city")
+    let cityName = document.querySelector("#CityName")
+    let time = document.querySelector("#citytime")
+    let temp = document.querySelector("#temp")
+    let text = document.querySelector("#text")
+    let icon = document.querySelector("#icon")
+
+
+    async function getdata(cityname) {
+
+        let response = await fetch(`http://api.weatherapi.com/v1/current.json?key=909e51cb6bc349d4bfa135006252807&q=${cityname}&aqi=yes`)
+        // console.log(response);
+        return await response.json();
+        //console.log(data);
+    }
+    // getdata()
+    btn.addEventListener("click", async () => {
+        let value = input.value;
+        let data = await getdata(value);
+        cityName.innerHTML = ` ${data.location.name} ,${data.location.region}, ${data.location.country} `;
+        time.innerHTML = ` ${data.location.localtime} `;
+        temp.innerHTML = ` ${data.current.temp_c} `
+        text.innerHTML = `${data.current.condition.text}`
+        icon.src = `${"https:"+data.current.condition.icon}`
+    })
+
+</script>
+
+</html>

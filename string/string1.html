@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //how  to create a string object
+    //1.
+let str1=new String('vishal')
+//2. by default js make the string object
+  let str='hello'
+
+  //predefined function
+  //1.concat-> to add two string
+ 
+  alert(str.concat(str1))
+//2. touppercase , tolowercase
+alert(str.toUpperCase())
+alert(str1.toLowerCase())
+
+//3.slice-> to extract the paticular part of string star to end
+  alert(str.slice(0,4))
+//4.split -> it is give the array of substring
+// join -> it give the string
+alert(str1.split(",").join())  
+
+let str2="   pinky"
+
+//5.trim->it erase white spaces
+alert(str2.trim())
+//6.substring-> it give specific chracter on specific index
+let str3='kushalkumar'
+
+alert(str3.substring(2,6))
+
+
+//7.substr-> it retun the specific character on specific  length 
+alert(str3.substr(2,6))
+
+//8.replace-> replace old to new
+
+alert(str3.replace('kushalkumar','kushal'))
+
+//9.it give the index of character
+alert(str3.charAt(5))
+ 
+document.writeln(str3.substring(0,5))
+</script>
+</html>

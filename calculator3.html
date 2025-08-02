@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 100vh;
+            width: 100vw;
+            background: coral;
+        }
+        .calculator {
+            width: 300px;
+            height: 530px;
+            border: 2px solid red;
+        
+            border-radius: 10px;
+            background: yellow;
+            padding: 20px;
+        }
+
+        #display {
+            width: 245px;
+            height: 10px;
+            border: 2px solid black;
+            border-radius: 5px;
+            padding: 20px;
+          
+        }
+       body, .calculator,#display{
+            display:flex ;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        button {
+            width: 56px;
+            height: 70px;
+            padding-right: 16px;
+            color: blue;
+            border: 3px solid black;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px 12px 4px 4px;
+            font-size: 20px;
+        }
+
+        .clear {
+            width: 290px;
+            height: 60px;
+            border: 3px solid yellow;
+            border-radius: 5px;
+            padding: 20px;
+            background: blue;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="calculator">
+        <input type="text" name="" id="display" disabled>
+       
+            <button onclick="press('1')">1</button>
+            <button onclick="press('2')"> 2</button>
+            <button onclick="press('3')">3</button>
+            <button onclick="press('+')">+</button>
+            <button onclick="press('4')">4</button>
+            <button onclick="press('5')">5 </button>
+            <button onclick="press('6')">6</button>
+            <button onclick="press('-')">-</button>
+            <button onclick="press('7')">7 </button>
+            <button onclick="press('8')">8</button>
+            <button onclick="press('9')">9</button>
+            <button onclick="calculate()">=</button>
+            <button onclick="press('0')">0</button>
+            <button onclick="press('*')">x</button>
+            <button onclick="press('/')">/</button>
+            <button onclick="press('.')">.</button>
+            <button onclick="cleardisplay()" class="clear">Clear</button>
+        
+    </div>
+</body>
+<script>
+    let display = document.querySelector("#display");
+    function press(val) {
+        display.value += val
+    }
+    function calculate() {
+        try {
+            display.value = eval(display.value)
+        }
+        catch {
+            display.value = "Error"
+        }
+    }
+    function cleardisplay() {
+        display.value = ""
+    }
+</script>
+
+</html>

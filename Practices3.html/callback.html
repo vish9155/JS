@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    function xyz(data,nextdata)
+    {
+        document.writeln("Hello")
+        setTimeout(()=>{
+          nextdata(data)
+        },2000)
+    }
+     function abc(data2,nextdata2)
+    {
+       setTimeout(()=>{
+           nextdata2(data2)
+        },2000)
+    }
+     function mnp(data3,nextdata3)
+    {
+         setTimeout(()=>{
+           nextdata3(data3)
+        },2000)
+    }
+xyz(1,(val)=>{document.writeln(val);abc(2,(val2)=>{document.writeln(val2);mnp(3,(val3)=>{document.writeln(val3)})})})
+
+</script>
+</html>

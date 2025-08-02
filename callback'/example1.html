@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //callback function is a passed as argument in other function.
+
+    function abc(x)
+    {
+        document.writeln("Hello");
+        x();
+    }
+    function xyz()
+    {
+        document.writeln("coder's")
+    }
+
+    abc(xyz)//we have passed as argument in other function
+
+</script>
+</html>

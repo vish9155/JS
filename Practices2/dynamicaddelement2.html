@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="checkbox" id="x" value="li">LI
+    <input type="checkbox" id="x" value="h1">H1
+    <input type="checkbox" id="x" value="h3">H2
+    <input type="checkbox" id="x" value="h3">H3
+    <input type="checkbox" id="x" value="h4">H4
+    <input type="checkbox" id="x" value="h5">H5
+    <input type="checkbox" id="x" value="h6">H6
+    <input type="checkbox" id="x" value="p">P
+    <input type="checkbox" id="x" value="div">Div
+    <input type="checkbox" id="x" value="span">span
+    <input type="checkbox" id="x" value="mark">mark
+    <input type="checkbox" id="x" value="ul">ul
+    <br><br>
+    Enter Text Here: <input type="text" id="tx">
+    <button type="button" onclick="add()">Add</button>
+    <div id="res"></div>
+</body>
+<script>
+
+    function add() {
+        let data = document.querySelectorAll("#x");
+        let res = document.querySelector("#res")
+        for (i = 0; i < data.length; i++) {
+            if (data[i].checked == true) {
+                let elm = data[i].value;
+                elm = document.createElement(elm);
+                let tx = document.querySelector("#tx").value;
+                tx = document.createTextNode(tx);
+                elm.appendChild(tx);
+                res.appendChild(elm);
+            }
+        }
+    }
+</script>
+
+</html>

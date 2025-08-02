@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    function getdata(data,nextdata)
+    {
+        return new Promise((resolve,reject)=>{
+            setTimeout(()=>{
+                //document.writeln(data)
+                if(nextdata)
+                {
+                    nextdata()
+                }
+                resolve("success")
+            },2000)
+        })
+    }
+
+    let x=getdata();
+   x.then((val)=>{
+    document.writeln(90);
+   })
+</script>
+</html>

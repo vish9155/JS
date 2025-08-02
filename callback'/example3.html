@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    function xyz(a,fun)
+    {
+        document.writeln("Hello");
+        setTimeout(()=>{fun(a)},2000)
+    }
+  /*  function call(data)
+    {
+        document.writeln(data)
+    }*/
+   // d=xyz(50,call)
+   d=xyz(50,(data)=>{document.writeln(data)})
+</script>
+</html>

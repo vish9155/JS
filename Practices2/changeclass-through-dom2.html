@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .A{
+            background-color: green;
+            color: red;
+        }
+        .B{
+            background: purple;
+            color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="res">This is second program to add multiple class in elemenet onclick event</h1>
+    <button onclick="add1()">Class A</button>
+    <button onclick="add2()">Class B</button>
+    
+    <h1 id="res2">This is second program to add multiple class in elemenet onclick event</h1>
+    <button onclick="add3()">Class A</button>
+    <button onclick="add4()">Class B</button>
+</body>
+<script>
+  
+
+    function add1()
+    {
+        if(document.querySelector("#res").className)
+        {
+            document.querySelector("#res").removeAttribute("class")
+        
+        }
+        else{
+            document.querySelector("#res").classList.add("A")
+        }
+    }
+     function add2()
+    {
+        if(document.querySelector("#res").className)
+        {
+             document.querySelector("#res").removeAttribute("class")
+        }
+        else{
+        document.querySelector("#res").classList.add("B")
+        }
+    }
+
+    let res2=document.querySelector("#res2");
+   
+    function add3()
+    {
+        if(res2.className)
+        {
+            res2.removeAttribute("class")
+        }
+        else{
+            res2.classList.add("A")
+        }
+    }
+function add4()
+{
+    if(res2.className)
+    {
+        res2.removeAttribute("class");
+    }
+    else{
+        res2.classList.add("B")
+    }
+}
+
+
+</script>
+</html>

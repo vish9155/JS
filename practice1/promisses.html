@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+
+
+    /*  function abc(data,nextdata)
+      {
+          return new Promise((resolve,reject)=>{
+              document.writeln("hello")
+            setTimeout(()=>{
+            
+             if(nextdata)
+             {
+              nextdata(data)
+             }
+             //document.writeln("It's succesfully run...")
+              resolve(200)
+            },2000)
+          })
+      
+      }
+   function xyz(data2,nextdata2)
+      {
+          return new Promise((resolve,reject)=>{
+       
+            setTimeout(()=>{
+            
+             if(nextdata2)
+             {
+              nextdata2(data2)
+             }
+             //document.writeln("It's succesfully run...")
+              resolve(200)
+            },2000)
+          })
+      
+      }
+   function mnp(data3,nextdata3)
+      {
+          return new Promise((resolve,reject)=>{
+           
+            setTimeout(()=>{
+            
+             if(nextdata3)
+             {
+              nextdata(data3)
+             }
+             //document.writeln("It's succesfully run...")
+              resolve(200)
+            },2000)
+          })
+      
+      }
+  
+   /*x.then((val)=>{
+      document.writeln("success")
+   })
+  
+  //this is a promise chain
+  
+   abc().then((val)=>{
+      document.writeln(1);
+   xyz().then((vl)=>{
+      document.writeln(2)
+  mnp().then((vl)=>{
+      document.writeln(3)
+   })   
+   })
+   })*/
+
+    /*  
+  
+     /* getdata(1).then((val)=>{
+          return getdata(2)
+         }).then((val)=>{
+          return getdata(3)
+         }).then((val)=>{
+          return getdata(4)
+         })*/
+
+   /* function getdata(data) {
+        return new Promise((resolve, reject) => {
+
+            setTimeout(() => {
+                document.writeln(data);
+            }, 2000)
+            resolve(200);
+        })
+    }*/
+    function getdata(data) {
+        return new Promise((resolve, reject) => {
+            setTimeout(() => {
+                document.writeln( data);
+                resolve(200)
+            }, 2000)
+        })
+    }
+    getdata(1).then((val) => {
+        return getdata(2)
+    }).then((val) => {
+        return getdata(3)
+    }).then((val) => {
+        return getdata(4)
+    })
+</script>
+
+</html>

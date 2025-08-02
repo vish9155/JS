@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        height: 150px;
+        width: 100%;
+        font-size: 100px;
+        color: red;
+        text-align: center;
+        margin-top: 30px;
+    }
+</style>
+
+<body onload="show()">
+    <h1 id="times"></h1>
+</body>
+<script>
+    function show() {
+        let date = new Date();
+        let h = date.getHours();
+        let m = date.getMinutes();
+        let s = date.getSeconds();
+        let session = "PM";
+
+        if (h > 12) {
+            h = h - 12;
+        }
+        if (h >= 12) {
+            session = "AM";
+        }
+        h = h < 10 ? "0" + h : h;
+        m = m < 10 ? "0" + m : m;
+        s = s < 10 ? "0" + s : s;
+
+        let time=h+":"+m+":"+s+" "+session;
+        document.querySelector("#times").innerHTML=time;
+        setTimeout(show,1000)
+    }
+</script>
+
+</html>

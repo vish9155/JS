@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    .red{
+        color:red;
+        font-size: 30px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+   </style>
+</head>
+<body>
+    <div id="res">Hello coder's</div>
+    <button onclick="add()">add</button>
+    <button onclick="remove()">remove</button>
+</body>
+<script>
+    function add(){
+        let x=document.getElementById("res").classList;
+        x.add("red")
+    }
+    function remove(){
+        let x=document.getElementById("res").classList;
+        x.remove("red")
+    }
+</script>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //IIFE=>immediately invoked function expression;
+function api(data)
+    {
+        return new Promise((resolve,reject)=>{
+            setTimeout(()=>{
+                document.writeln(data);
+                resolve('success')
+            },2000)
+        })
+    }
+
+   (async function getdata()
+    {
+       await api(1)
+       await api(2)
+       await api(3)
+       await api(4)
+    })
+    ();//IIFE=>immediate invoked function
+    
+    
+</script>
+</html>

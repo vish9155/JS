@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<!--<body>
+    <input type="text" id="one" >
+    <select  id="op">
+        <option value="select">select</option>
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+    </select>
+    <input type='text' name="" id="two">
+    <button onclick="cal()">calculate</button>
+    <input type="text" id="res" readonly="">
+
+</body>
+<script>
+   
+    function cal() {
+     let a=document.getElementById("one").value;
+     let b=document.getElementById("two").value;
+     let ope=document.getElementById("op").value;
+    
+
+        if (ope=="+") {
+            let res = parseInt(a)+parseInt(b);
+        }
+        else if (ope=="-") {
+            let res = parseInt(a)-parseInt(b);
+        }
+        else if (ope=="*") {
+            let res = parseInt(a)*parseInt(b);
+        }
+        else if (ope=="/") {
+            let res = parseInt(a)/parseInt(b);
+        }
+        document.getElementById("res").value=res;
+    }
+</script>-->
+<body>
+ <input type="text"  id="one" size="1" autofocus>
+  <select id="opr" >
+    <option value="select">select</option>
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">*</option>
+    <option value="/">/</option>
+</select>
+ 
+ 
+ <input type="text" name="" id="two" size="1" >
+ <button onclick="cal()">calculate</button>
+ <input type="text" name="" id="res" readonly="">
+</body>
+<script>
+   
+    function cal()
+    {
+     var x=parseInt(document.getElementById("one").value)
+  
+    var y=parseInt(document.getElementById("two").value)
+    var opr=document.getElementById("opr").value
+   
+    if(opr=="+")
+    {
+        var res=(x)+(y)
+    }
+    else if(opr=="-")
+    {
+        var res=(x)-(y)
+    }
+    else if(opr=="*")
+    {
+        var res=(x)*(y)
+    }
+   else if(opr=="/")
+    {
+        var res=(x)/(y)
+    }
+    document.getElementById("res").value=res
+}
+</script>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    please enter a number 5 to 10
+    <br><br>
+    <input type="text" name="" id="" value="" onkeyup="val(this)">
+    <div class="re"></div>
+</body>
+<script>
+document.querySelector(".re").style.color="red";
+function val(x)
+{
+    try{
+     if(isNaN(x.value))
+     {
+        throw"Please enter only number";
+     }
+     else{
+     
+       if(x.value>5 && x.value<=10)
+       {
+        throw"number is out of range"
+       }
+       else{
+        throw""
+       }
+     }
+    }
+    catch(errmessage)
+    {
+   document.querySelector(".re").innerHTML=errmessage
+    }
+    finally{
+        //x.value=""//at last jo print karana ho
+    }
+}
+</script>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    please enter a number b|w 5 to 10
+    <br>
+    <input type="text" id="num">
+    <button onclick="test()">click</button>
+    <h1 id="res"></h1>
+</body>
+<script>
+    document.getElementById("res").style.color="red"
+    let a = document.getElementById("num")
+    function test() {
+        let x = a.value;
+        try {
+            if (isNaN(x)) {
+                throw "this is not a number";
+            }
+            else {
+                if (a < 5 || a > 10) {
+                    throw "Out of range";
+                }
+                else {
+                    throw " "
+                }
+            }
+        }
+        catch(errmessage)
+        {
+      document.getElementById("res").innerHTML=errmessage;
+        }
+        finally{
+            x.value=""
+        }
+    }
+</script>
+
+</html>

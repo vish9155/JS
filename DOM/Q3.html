@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="head">Hello</h1>
+    <button onclick="show()">Show|Hide</button>
+</body>
+<script>
+    //visiblity hidden or show
+    function show(){
+    let toggle=document.getElementById("head").style.visibility;
+    if(toggle=='hidden')
+    {
+        document.getElementById("head").style.visibility="visible";
+    }
+    else{
+     document.getElementById("head").style.visibility="hidden";
+    }
+}
+</script>
+</html>

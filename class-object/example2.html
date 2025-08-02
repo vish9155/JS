@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    class student {
+        st_detail_set(name, roll, course) {
+            this.name = name;
+            this.roll = roll;
+            this.course = course;
+        }
+        st_detail_get() {
+            document.writeln("Name:" + this.name + "<br>");
+            document.writeln("Roll:" + this.roll + "<br>");
+            document.writeln("Course:" + this.course + "<br>");
+        }
+        st_result(p, m, c, b, e) {
+            this.p = p;
+            this.m = m;
+            this.c = c;
+            this.b = b;
+            this.e = e;
+        }
+        st_result_get() {
+        let   total = this.p + this.m + this.c + this.b + this.e;
+        let   avg = total * 100 / 500;
+            document.writeln("Total Marks:" + total + "<br>");
+            document.writeln("Avg Marks:" + avg + "<br>");
+        }
+    }
+
+    let st1 = new student();
+    st1.st_detail_set("vishal", 38, "BCA");
+    st1.st_detail_get();
+    st1.st_result(94,86,78,77,76);
+    st1.st_result_get();
+</script>
+
+</html>

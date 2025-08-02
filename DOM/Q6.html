@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="checkbox" class="x" value="h1">H1
+    <input type="checkbox" class="x" value="h2">H2
+    <input type="checkbox" class="x" value="li">Li
+    <input type="checkbox" class="x" value="h3">H3
+    <br><br>
+    Enter tex: <input type="text" class="tx">
+    <br>
+    <br>
+    <button onclick="add()">Add</button>
+    <br>
+    <br>
+    <div class="dv"></div>
+</body>
+<script>
+    function add()
+    {
+    let dv=document.querySelector(".dv");
+    let el=document.querySelectorAll(".x");
+    for(let i=0;i<el.length;i++)
+    {
+        if(el[i].checked==true)
+        {
+            let elm=el[i].value;
+            elm=document.createElement(elm);
+            let tx=document.querySelector(".tx").value;
+            tx=document.createTextNode(tx);
+            elm.appendChild(tx);
+            dv.appendChild(elm)
+
+        }
+    }
+    }
+</script>
+</html>

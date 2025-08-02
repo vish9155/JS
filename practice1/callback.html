@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    /*function xyz(data,nextdata)
+    {
+        setTimeout(()=>{
+          
+       
+            
+                nextdata(data)
+            
+        },2000)
+    }
+    function abc(x,fun1)
+    {
+        setTimeout(()=>{
+      
+          
+            
+                fun1(x)
+            
+        },2000)
+    }
+     function mnp(y,fun2)
+    {
+        setTimeout(()=>{
+    
+            
+            
+                fun2(y)
+            
+        },2000)
+    }
+
+    
+    xyz(90,(val)=>{
+        document.writeln(val);
+     abc(200,(vl2)=>{
+        document.writeln(vl2);
+        mnp(99,(vl3)=>{
+            document.writeln(vl3)
+        })
+     })
+    })*/
+
+    function getdata(data,nextdata)
+    {
+        setTimeout(()=>{
+            document.writeln(data);
+            if(nextdata){
+                nextdata()
+            }
+        },2000)
+    }
+ getdata(100,()=>{
+    getdata(80,()=>{
+        getdata(70)
+    })
+ })
+    
+</script>
+</html>

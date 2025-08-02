@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    function abc(val1, fun) {
+        document.writeln("hello")
+        setTimeout(() => {
+         
+            if(fun)
+            {
+             fun(val1)
+            }
+        }, 2000)
+    }
+    function xyz(val2, fun2) {
+ 
+        setTimeout(() => {
+            fun2(val2)
+        }, 2000)
+    }
+    function mnp(val3, fun3) {
+     
+        setTimeout(() => {
+            fun3(val3)
+        }, 2000)
+    }
+
+    //the function pass as argument is called a callback function
+    //this is callbackk hell
+
+    abc("vishal", (data) => {
+        document.writeln(data);
+        xyz("kushal", (data2) => {
+            document.writeln(data2);
+            mnp("shalini", (data3) => {
+                document.writeln(data3)
+            })
+        })
+    })
+</script>
+
+</html>

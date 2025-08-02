@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <input type="text" id="first">
+
+    <select id="opr">
+
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">x</option>
+        <option value="/">/</option>
+    </select>
+    <input type="text" size="1" id="two">
+    <button onclick="calculate()">=</button>
+    <input type="text" id="res" readonly>
+
+</body>
+<script>
+    function calculate() {
+        let a = document.getElementById("first").value;
+        let b = document.getElementById("two").value
+        let opr = document.getElementById("opr").value;
+        let res;
+        if (opr == "+") {
+             res = parseInt(a) + parseInt(b);
+        }
+
+        else if (opr == "-") {
+             res = parseInt(a) - parseInt(b);
+        }
+
+        else if (opr == "*") {
+             res = parseInt(a) * parseInt(b);
+        }
+
+        else if (opr == "/") {
+             res = parseInt(a) / parseInt(b);
+        }
+        document.getElementById("res").value = res;
+    }
+
+</script>
+
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .red{
+            color: blue;
+            background: red;
+        }
+        .blue{
+            color: red;
+            background: blue;
+        }
+    </style>
+</head>
+<body>
+    <div id="res">hello</div>
+    <button onclick="add1()">Class A</button>
+    <button onclick="add2()">class B</button>
+    <div id="res1">Hello coder's</div>
+    <button onclick="add3()">class A</button>
+    <button onclick="add4()">class B</button>
+</body>
+<script>
+    function add1()
+    {
+        if(document.getElementById("res").className)
+        {
+        document.getElementById("res").removeAttribute("class");
+        }
+        else{
+            document.getElementById("res").classList.add("red")
+        }
+    }
+     function add2()
+    {
+        if(document.getElementById("res").className)
+        {
+      let x=document.getElementById("res").removeAttribute("class");
+        }
+        else{
+            document.getElementById("res").classList.add("blue")
+        }
+    }
+      function add3()
+    {
+        if(document.getElementById("res1").className)
+        {
+        document.getElementById("res1").removeAttribute("class");
+        }
+        else{
+            document.getElementById("res1").classList.add("red")
+        }
+    }
+     function add4()
+    {
+        if(document.getElementById("res1").className)
+        {
+      let x=document.getElementById("res1").removeAttribute("class");
+        }
+        else{
+            document.getElementById("res1").classList.add("blue")
+        }
+    }
+</script>
+</html>

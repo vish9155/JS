@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    function xyz(a,fun)
+    {
+     //   document.writeln("hello")
+        setTimeout(()=>{fun(a)},2000)
+    }
+    function abc(b,fun2)
+    {
+    // document.writeln("india");
+     setTimeout(()=>{
+        fun2(b)
+     },2000)
+    }
+     function p(c,fun3)
+    {
+    // document.writeln("india");
+     setTimeout(()=>{
+        fun3(c)
+     },2000)
+    }
+    xyz(50,(data)=>{document.writeln(data) ; abc(90,(val)=>{document.writeln(val);p(70,(pr)=>{document.writeln(pr)})})})
+
+    //in upper nesting of callback function is massive or difficult so this is callbackhell;
+</script>
+</html>

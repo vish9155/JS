@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="res"></h1>
+    <input type="text" onkeyup="val(this)">
+</body>
+<script>
+
+    document.getElementById("res").style.color="red";
+
+    function val(e)
+    {
+        try{
+    if(isNaN(e.value))
+    {
+        throw "Please Enter Only Number"
+    }
+    else{
+       if(e.value>=6 && e.value<=10)
+       {
+        throw "number is out of range"
+       }
+       else{
+        throw ""
+       }
+        }
+    }
+        catch(err)
+        {
+            document.getElementById("res").innerHTML=err;
+        }
+    }
+
+</script>
+</html>

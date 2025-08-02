@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const getpromise=()=>{
+        return new promise((resolve,reject)=>{
+            document.writeln('hello');
+            resolve('success')
+        })
+    }
+
+    let pro=getpromise();
+    pro.then((val)=>{
+        document.writeln(val)
+    })
+    pro.catch((err)=>{
+        document.writeln('error'+err)
+    })
+</script>
+</html>

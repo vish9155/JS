@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="add()">Add</button>
+    <div class="containner">
+
+    </div>
+</body>
+<script>
+    let container=document.querySelector(".containner");
+    function add()
+    {
+        let elm=document.createElement("h1");
+        elm.innerHTML='vishal kumar';
+        container.appendChild(elm);
+    }
+</script>
+</html>

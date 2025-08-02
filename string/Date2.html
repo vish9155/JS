@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="res"></h1>
+    <button id="fulldate" onclick="fulldate()">Fulldate</button>
+    <button onclick="getdate()">date</button>
+    <button onclick="getday()">day</button>
+    <button onclick="getmonth()">month</button>
+    <button onclick="getyear()">year</button>
+  
+</body>
+<script>
+    let Dates=new Date();
+    function fulldate()
+    {
+        document.getElementById("res").innerText=Date()
+    }
+    function getdate()
+    {
+        document.getElementById("res").innerText=Dates.getDate()
+    }
+    function getday()
+     {
+        let day=["sunday",'monday','tue','wed','fri','sat'];
+        document.getElementById("res").innerText=day[Dates.getDay()]
+    }
+    function getmonth()
+    {
+        let month=['jan','feb','march','apr','may','jun','july','aug','sep','oct','nov','dec']
+        document.getElementById("res").innerText=month[
+        Dates.getMonth()]
+    }
+    function getyear()
+    {
+        document.getElementById("res").innerText=Dates.getFullYear()
+    }
+</script>
+</html>
